@@ -183,6 +183,10 @@ export const en = {
     auditLog: 'Audit Log',
     resetDemo: 'Reset Demo Data',
   },
-} as const;
+};
 
-export type TranslationDict = typeof en;
+type DeepString<T> = {
+  [K in keyof T]: T[K] extends string ? string : DeepString<T[K]>;
+};
+
+export type TranslationDict = DeepString<typeof en>;
