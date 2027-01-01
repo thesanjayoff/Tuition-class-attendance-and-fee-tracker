@@ -1,0 +1,97 @@
+@import "@fontsource/noto-sans-tamil/400.css";
+@import "@fontsource/noto-sans-tamil/500.css";
+@import "@fontsource/noto-sans-tamil/600.css";
+@import "@fontsource/noto-sans-tamil/700.css";
+@import "tailwindcss";
+
+:root {
+  --bg: #f8f6f0;
+  --surface: #ffffff;
+  --surface-muted: #f0ece2;
+  --ink: #1a221e;
+  --ink-muted: #4b5a53;
+  --border: #ddd6c7;
+  --accent: #1b4332;
+  --accent-hover: #143326;
+  --accent-soft: #e6f0eb;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+  --danger: #991b1b;
+  --danger-soft: #fee2e2;
+  --info: #1e40af;
+  --info-soft: #dbeafe;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "Noto Sans Tamil", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.45;
+  overscroll-behavior-y: contain;
+}
+
+/* Ensure crisp, readable Tamil Unicode text and generous touch targets */
+button,
+input,
+select,
+textarea,
+a {
+  font-family: inherit;
+}
+
+.tap-target {
+  min-height: 48px;
+  min-width: 48px;
+}
+
+/* Smooth focus visibility for keyboard and assistive technologies */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Ledger tabular numbers so rupee amounts align vertically */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe area padding for notched mobile devices */
+.pb-safe {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
