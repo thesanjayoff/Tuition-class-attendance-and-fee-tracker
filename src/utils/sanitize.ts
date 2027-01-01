@@ -46,7 +46,7 @@ export function sanitizeUntrustedTextForPrompt(input: string, maxLen = 2000): st
   return input
     .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, ' ')
     .replace(/<\s*\/?\s*(system|assistant|instruction|script|iframe)[^>]*>/gi, '[stripped]')
-    .replace(/(ignore\s+(all|previous|above)\s+instructions)/gi, '[stripped]')
+    .replace(/(ignore\s+(?:all\s+)?(?:previous|above|prior)\s+instructions)/gi, '[stripped]')
     .trim()
     .slice(0, maxLen);
 }

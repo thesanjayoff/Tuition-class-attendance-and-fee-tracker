@@ -58,8 +58,9 @@ export function parseStudentsCsv(csvText: string, batches: Batch[]): CsvImportRo
   const lines = cleaned.split(/\r?\n/).filter((l) => l.trim().length > 0);
   if (lines.length === 0) return [];
 
-  const first = parseCsvLine(lines[0]).map((h) => h.toLowerCase());
-  const hasHeader = first.some((h) => h.includes('name') || h.includes('class') || h.includes('phone'));
+  const first = parseCsvLine(lines[0]).map((h) => h.toLowerCase().trim());
+  const headerTokens = new Set(['name', 'nameen', 'nameta', 'class', 'board', 'school', 'ageband', 'guardianname', 'guardianphone', 'phone', 'batch']);
+  const hasHeader = first.some((h) => headerTokens.has(h.replace(/\s+/g, ''))) && !/\d{10}/.test(lines[0]);
   const dataLines = hasHeader ? lines.slice(1) : lines;
 
   return dataLines.map((line, idx) => {
