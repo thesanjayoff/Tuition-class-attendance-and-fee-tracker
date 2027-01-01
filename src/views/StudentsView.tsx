@@ -274,7 +274,7 @@ export function StudentsView({ onOpenParentView }: { onOpenParentView: (token: s
             className={`tap-target shrink-0 rounded-full px-3.5 text-xs font-semibold transition ${
               statusFilter === st
                 ? 'bg-[#1b4332] text-white'
-                : 'border border-[#ddd6c7] bg-white text-[#3a4741]'
+                : 'border border-[#cdd7d1] bg-white text-[#3a4741]'
             }`}
           >
             {st === 'all' ? t.common.all : t.students[st]}
@@ -297,7 +297,7 @@ export function StudentsView({ onOpenParentView }: { onOpenParentView: (token: s
                 key={stu.id}
                 type="button"
                 onClick={() => setSelected(stu)}
-                className="flex w-full items-center justify-between gap-3 rounded-2xl border border-[#ddd6c7] bg-white p-3.5 text-left transition hover:border-[#1b4332]"
+                className="flex w-full items-center justify-between gap-3 rounded-2xl border border-[#cdd7d1] bg-white p-3.5 text-left transition hover:border-[#1b4332]"
               >
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-1.5">
@@ -359,7 +359,7 @@ export function StudentsView({ onOpenParentView }: { onOpenParentView: (token: s
                   <span>{selected.joinDate}</span>
                 </div>
                 {selected.guardians.map((g) => (
-                  <div key={g.id} className="mt-2 flex items-center justify-between border-t border-[#eee8db] pt-2 text-xs">
+                  <div key={g.id} className="mt-2 flex items-center justify-between border-t border-[#dce4df] pt-2 text-xs">
                     <span>{g.name} ({g.relation}) · +{g.phone}</span>
                     <Badge tone={g.consentGiven ? 'green' : 'amber'}>
                       <ShieldCheck className="h-3 w-3" /> {g.consentGiven ? 'Consent OK' : 'Pending'}
@@ -390,7 +390,7 @@ export function StudentsView({ onOpenParentView }: { onOpenParentView: (token: s
                 </SecondaryButton>
 
                 {links.map((l) => (
-                  <div key={l.id} className="rounded-xl border border-[#e5dfd2] bg-[#faf8f4] p-2.5 text-xs space-y-1.5">
+                  <div key={l.id} className="rounded-xl border border-[#d6e0da] bg-[#f4f8f5] p-2.5 text-xs space-y-1.5">
                     <div className="flex items-center justify-between">
                       <span className="font-mono text-[11px] truncate max-w-[180px]">{l.token.slice(0, 14)}…</span>
                       <Badge tone={l.revokedAt ? 'red' : 'green'}>
@@ -539,7 +539,7 @@ export function StudentsView({ onOpenParentView }: { onOpenParentView: (token: s
           const bal = computeStudentBalancePaise(state.ledger, exitStudent.id);
           return (
             <div className="space-y-3">
-              <div className="rounded-xl bg-[#faf8f4] p-3 text-sm border border-[#e5dfd2]">
+              <div className="rounded-xl bg-[#f4f8f5] p-3 text-sm border border-[#d6e0da]">
                 <div><strong>{exitStudent.nameEn}</strong></div>
                 <div>Closing balance: <strong className="tabular-nums">{formatINR(bal)}</strong> ({bal > 0 ? 'Pending dues' : bal < 0 ? 'Unused advance' : 'Clear'})</div>
               </div>
@@ -582,7 +582,7 @@ export function StudentsView({ onOpenParentView }: { onOpenParentView: (token: s
           {csvRows.length > 0 && (
             <div className="space-y-2 max-h-48 overflow-y-auto">
               {csvRows.map((r) => (
-                <div key={r.rowNumber} className="rounded-xl border border-[#e5dfd2] bg-white p-2 text-xs">
+                <div key={r.rowNumber} className="rounded-xl border border-[#d6e0da] bg-white p-2 text-xs">
                   <div className="font-semibold">Row {r.rowNumber}: {r.nameEn} ({r.nameTa})</div>
                   {r.errors.map((e, i) => <div key={i} className="text-[#991b1b]">{e}</div>)}
                 </div>

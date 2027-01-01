@@ -31,7 +31,7 @@ export function LockScreen({
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#f8f6f0] p-4">
+    <div className="flex min-h-screen items-center justify-center bg-[#f1f5f3] p-4">
       <Card className="w-full max-w-sm space-y-4 p-6 text-center">
         <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#1b4332] text-white">
           <Lock className="h-7 w-7" />

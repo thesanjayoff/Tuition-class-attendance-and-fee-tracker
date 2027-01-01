@@ -69,7 +69,7 @@ export function ParentPortalView({ token, onBack }: { token: string; onBack?: ()
             <div className="text-lg font-bold text-[#1b4332]">{view.attendanceSummary.ratePercent}%</div>
             <div>Rate</div>
           </div>
-          <div className="rounded-xl bg-[#faf8f4] p-2">
+          <div className="rounded-xl bg-[#f4f8f5] p-2">
             <div className="text-lg font-bold">{view.attendanceSummary.present}</div>
             <div>Present</div>
           </div>
@@ -105,7 +105,7 @@ export function ParentPortalView({ token, onBack }: { token: string; onBack?: ()
           <p className="text-xs text-[#4b5a53]">No tests recorded yet.</p>
         ) : (
           view.testMarks.map((tm, i) => (
-            <div key={i} className="flex items-center justify-between border-b border-[#eee8db] py-2 text-sm last:border-0">
+            <div key={i} className="flex items-center justify-between border-b border-[#dce4df] py-2 text-sm last:border-0">
               <div>
                 <div className="font-semibold">{tm.title}</div>
                 <div className="text-xs text-[#4b5a53]">{tm.date}{tm.comment ? ` · ${tm.comment}` : ''}</div>

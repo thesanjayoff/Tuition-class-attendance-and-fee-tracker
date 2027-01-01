@@ -5,12 +5,12 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #f8f6f0;
+  --bg: #f1f5f3;
   --surface: #ffffff;
-  --surface-muted: #f0ece2;
+  --surface-muted: #e4ece7;
   --ink: #1a221e;
   --ink-muted: #4b5a53;
-  --border: #ddd6c7;
+  --border: #cdd7d1;
   --accent: #1b4332;
   --accent-hover: #143326;
   --accent-soft: #e6f0eb;

@@ -435,7 +435,7 @@ export function MoreView({ onOpenTests }: { onOpenTests?: () => void } = {}) {
               Students eligible for anonymisation ({retentionCandidates.length}):
             </div>
             {retentionCandidates.map((c) => (
-              <div key={c.studentId} className="flex items-center justify-between rounded-xl border border-[#e5dfd2] p-2.5 text-xs">
+              <div key={c.studentId} className="flex items-center justify-between rounded-xl border border-[#d6e0da] p-2.5 text-xs">
                 <span>{c.nameEn} (left {c.leaveDate}, {c.monthsSinceExit} mo ago)</span>
                 <SecondaryButton
                   onClick={() => {
@@ -562,7 +562,7 @@ export function MoreView({ onOpenTests }: { onOpenTests?: () => void } = {}) {
               {ocrText.trim() && (
                 <div className="space-y-1 text-xs">
                   {parseRegisterOcrLines(ocrText, state.students).map((r, i) => (
-                    <div key={i} className="rounded-lg bg-[#faf8f4] px-2.5 py-1.5 flex justify-between">
+                    <div key={i} className="rounded-lg bg-[#f4f8f5] px-2.5 py-1.5 flex justify-between">
                       <span>{r.matchedStudentName ?? 'Unmatched'}: {r.rawLine}</span>
                       <Badge tone={r.suggestedStatus === 'absent' ? 'red' : 'green'}>{r.suggestedStatus}</Badge>
                     </div>
@@ -578,7 +578,7 @@ export function MoreView({ onOpenTests }: { onOpenTests?: () => void } = {}) {
                 placeholder="Context note (e.g. practice fractions)"
                 className={inputCls}
               />
-              <pre className="overflow-x-auto rounded-xl bg-[#faf8f4] p-2 text-[11px] text-[#3a4741]">
+              <pre className="overflow-x-auto rounded-xl bg-[#f4f8f5] p-2 text-[11px] text-[#3a4741]">
                 {buildPoliteDraftPreview({ purpose: 'progress_comment', locale, contextNote: aiNote, aiMode: state.settings.aiMode }).sanitizedPayload}
               </pre>
               <SecondaryButton
@@ -679,7 +679,7 @@ export function MoreView({ onOpenTests }: { onOpenTests?: () => void } = {}) {
               key={item.id}
               type="button"
               onClick={() => setSection(item.id)}
-              className="tap-target flex w-full items-center justify-between gap-3 rounded-2xl border border-[#ddd6c7] bg-white p-3.5 text-left transition hover:border-[#1b4332]"
+              className="tap-target flex w-full items-center justify-between gap-3 rounded-2xl border border-[#cdd7d1] bg-white p-3.5 text-left transition hover:border-[#1b4332]"
             >
               <div className="flex items-center gap-3">
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#f1f8f4] text-[#1b4332]">

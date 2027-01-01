@@ -216,7 +216,7 @@ export function BatchesView() {
             <span>{t.batches.addException}</span>
           </SecondaryButton>
         </div>
-        <div className="divide-y divide-[#eee8db]">
+        <div className="divide-y divide-[#dce4df]">
           {upcomingSessions.slice(0, 14).map((s) => {
             const b = batches.find((x) => x.id === s.batchId);
             return (
@@ -255,7 +255,7 @@ export function BatchesView() {
           </SecondaryButton>
         </div>
         {state.notices.map((n) => (
-          <div key={n.id} className="rounded-xl border border-[#e5dfd2] bg-[#faf8f4] p-3">
+          <div key={n.id} className="rounded-xl border border-[#d6e0da] bg-[#f4f8f5] p-3">
             <div className="flex items-center justify-between gap-2">
               <span className="font-semibold text-[#1a221e]">{n.title}</span>
               <Badge tone="neutral">{n.publicShareCode}</Badge>
@@ -301,7 +301,7 @@ export function BatchesView() {
                   className={`tap-target rounded-xl border px-3 text-xs font-semibold ${
                     days.includes(d)
                       ? 'border-[#1b4332] bg-[#1b4332] text-white'
-                      : 'border-[#cfc7b4] bg-white text-[#1a221e]'
+                      : 'border-[#b9c7bf] bg-white text-[#1a221e]'
                   }`}
                 >
                   {getDayName(d, locale)}

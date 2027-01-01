@@ -386,7 +386,7 @@ export function AttendanceView({
       </div>
 
       {/* Summary pills + Voice + Save */}
-      <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#ddd6c7] bg-white p-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#cdd7d1] bg-white p-3">
         <div className="flex flex-wrap gap-2 text-xs font-semibold">
           <Badge tone="green">{t.common.present}: {counts.present}</Badge>
           <Badge tone="red">{t.common.absent}: {counts.absent}</Badge>
@@ -505,7 +505,7 @@ export function AttendanceView({
               <p className="text-[#4b5a53]">{t.attendance.noEdits}</p>
             ) : (
               attendanceLogs.slice(0, 20).map((log) => (
-                <div key={log.id} className="rounded-xl bg-[#faf8f4] p-2.5 border border-[#e5dfd2]">
+                <div key={log.id} className="rounded-xl bg-[#f4f8f5] p-2.5 border border-[#d6e0da]">
                   <div className="font-semibold text-[#1a221e]">{log.field}</div>
                   <div className="text-[#4b5a53]">
                     {log.previousValue} → <span className="font-semibold">{log.newValue}</span> · {log.editedBy}

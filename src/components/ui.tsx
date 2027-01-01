@@ -10,7 +10,7 @@ export function Card({
 }) {
   return (
     <div
-      className={`rounded-2xl border border-[#ddd6c7] bg-white p-4 shadow-[0_1px_2px_rgba(26,34,30,0.04)] ${className}`}
+      className={`rounded-2xl border border-[#cdd7d1] bg-white p-4 shadow-[0_1px_2px_rgba(26,34,30,0.04)] ${className}`}
     >
       {children}
     </div>
@@ -25,7 +25,7 @@ export function Badge({
   tone?: 'neutral' | 'green' | 'amber' | 'red' | 'blue';
 }) {
   const styles = {
-    neutral: 'bg-[#f0ece2] text-[#3a4741]',
+    neutral: 'bg-[#e4ece7] text-[#3a4741]',
     green: 'bg-[#e6f0eb] text-[#1b4332]',
     amber: 'bg-[#fef3c7] text-[#92400e]',
     red: 'bg-[#fee2e2] text-[#991b1b]',
@@ -61,7 +61,7 @@ export function SecondaryButton({
   return (
     <button
       {...props}
-      className={`tap-target inline-flex items-center justify-center gap-2 rounded-xl border border-[#c9c0ad] bg-white px-4 py-2.5 text-sm font-semibold text-[#1a221e] transition hover:bg-[#f0ece2] active:scale-[0.98] disabled:opacity-50 ${className}`}
+      className={`tap-target inline-flex items-center justify-center gap-2 rounded-xl border border-[#b9c7bf] bg-white px-4 py-2.5 text-sm font-semibold text-[#1a221e] transition hover:bg-[#e4ece7] active:scale-[0.98] disabled:opacity-50 ${className}`}
     >
       {children}
     </button>
@@ -87,7 +87,7 @@ export function FieldLabel({
 }
 
 export const inputCls =
-  'tap-target w-full rounded-xl border border-[#cfc7b4] bg-white px-3.5 py-2.5 text-sm text-[#1a221e] placeholder:text-[#7c8882] focus:border-[#1b4332] focus:outline-none focus:ring-2 focus:ring-[#1b4332]/20';
+  'tap-target w-full rounded-xl border border-[#b9c7bf] bg-white px-3.5 py-2.5 text-sm text-[#1a221e] placeholder:text-[#7c8882] focus:border-[#1b4332] focus:outline-none focus:ring-2 focus:ring-[#1b4332]/20';
 
 export function Modal({
   open,
@@ -108,14 +108,14 @@ export function Modal({
       aria-modal="true"
       aria-label={title}
     >
-      <div className="max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-t-3xl bg-[#f8f6f0] p-5 shadow-xl sm:rounded-3xl">
+      <div className="max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-t-3xl bg-[#f1f5f3] p-5 shadow-xl sm:rounded-3xl">
         <div className="mb-4 flex items-center justify-between gap-3">
           <h2 className="text-lg font-bold text-[#1a221e]">{title}</h2>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close"
-            className="tap-target flex h-10 w-10 items-center justify-center rounded-full border border-[#ddd6c7] bg-white text-[#1a221e] hover:bg-[#f0ece2]"
+            className="tap-target flex h-10 w-10 items-center justify-center rounded-full border border-[#cdd7d1] bg-white text-[#1a221e] hover:bg-[#e4ece7]"
           >
             <X className="h-5 w-5" />
           </button>

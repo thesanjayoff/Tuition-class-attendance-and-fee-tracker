@@ -221,11 +221,11 @@ export function TestsView() {
                       {agg.average}/{currentTest.totalMarks}
                     </div>
                   </div>
-                  <div className="rounded-xl bg-[#faf8f4] p-2.5">
+                  <div className="rounded-xl bg-[#f4f8f5] p-2.5">
                     <div className="text-[11px] text-[#4b5a53]">{t.tests.highest}</div>
                     <div className="tabular-nums text-lg font-bold">{agg.highest}</div>
                   </div>
-                  <div className="rounded-xl bg-[#faf8f4] p-2.5">
+                  <div className="rounded-xl bg-[#f4f8f5] p-2.5">
                     <div className="text-[11px] text-[#4b5a53]">{t.tests.lowest}</div>
                     <div className="tabular-nums text-lg font-bold">{agg.lowest}</div>
                   </div>
@@ -242,7 +242,7 @@ export function TestsView() {
                         <span className="font-semibold">{ts.topic}</span>
                         <span>{ts.avgPct}% ({ts.samples} samples)</span>
                       </div>
-                      <div className="h-2 rounded-full bg-[#eee8db]">
+                      <div className="h-2 rounded-full bg-[#dce4df]">
                         <div className="h-2 rounded-full bg-[#1b4332]" style={{ width: `${ts.avgPct}%` }} />
                       </div>
                       {ts.lowSample && <p className="text-[11px] text-[#b45309]">{t.tests.lowSampleWarning}</p>}
@@ -268,7 +268,7 @@ export function TestsView() {
                           disabled={!canEdit}
                           value={rec?.status ?? 'graded'}
                           onChange={(e) => updateStudentMark(stu.id, e.target.value as MarkStatus, '')}
-                          className="tap-target rounded-xl border border-[#cfc7b4] bg-white px-2 text-xs font-semibold"
+                          className="tap-target rounded-xl border border-[#b9c7bf] bg-white px-2 text-xs font-semibold"
                         >
                           <option value="graded">Score</option>
                           <option value="absent">Absent</option>
@@ -284,7 +284,7 @@ export function TestsView() {
                             value={rec?.marks ?? ''}
                             onChange={(e) => updateStudentMark(stu.id, 'graded', e.target.value)}
                             placeholder={`/${currentTest.totalMarks}`}
-                            className="tap-target w-20 rounded-xl border border-[#cfc7b4] bg-white px-2 text-center tabular-nums font-bold"
+                            className="tap-target w-20 rounded-xl border border-[#b9c7bf] bg-white px-2 text-center tabular-nums font-bold"
                           />
                         )}
                       </div>
@@ -327,7 +327,7 @@ export function TestsView() {
                         key={stu.id}
                         type="button"
                         onClick={() => cycleHomework(hw.id, stu.id)}
-                        className="tap-target flex items-center justify-between rounded-xl border border-[#e5dfd2] bg-[#faf8f4] px-3 text-left text-xs"
+                        className="tap-target flex items-center justify-between rounded-xl border border-[#d6e0da] bg-[#f4f8f5] px-3 text-left text-xs"
                       >
                         <span className="truncate font-semibold">{locale === 'ta' ? stu.nameTa : stu.nameEn}</span>
                         <Badge tone={tone}>{st}</Badge>

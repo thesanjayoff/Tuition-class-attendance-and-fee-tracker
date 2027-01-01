@@ -69,9 +69,9 @@ function AppShell() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#f8f6f0] pb-24">
+    <div className="min-h-screen bg-[#f1f5f3] pb-24">
       {/* Top App Bar */}
-      <header className="sticky top-0 z-30 border-b border-[#ddd6c7] bg-[#f8f6f0]/95 backdrop-blur-sm no-print">
+      <header className="sticky top-0 z-30 border-b border-[#cdd7d1] bg-[#f1f5f3]/95 backdrop-blur-sm no-print">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-2 px-4 py-2.5">
           <div className="min-w-0">
             <div className="truncate text-base font-bold text-[#1b4332]">
@@ -91,7 +91,7 @@ function AppShell() {
             <button
               type="button"
               onClick={toggleLocale}
-              className="tap-target rounded-xl border border-[#cfc7b4] bg-white px-3 text-xs font-bold text-[#1b4332] hover:bg-[#e6f0eb]"
+              className="tap-target rounded-xl border border-[#b9c7bf] bg-white px-3 text-xs font-bold text-[#1b4332] hover:bg-[#e6f0eb]"
             >
               {t.common.language}
             </button>
@@ -99,7 +99,7 @@ function AppShell() {
               type="button"
               onClick={lockApp}
               aria-label={t.common.lockApp}
-              className="tap-target flex h-11 w-11 items-center justify-center rounded-xl border border-[#cfc7b4] bg-white text-[#1a221e] hover:bg-[#f0ece2]"
+              className="tap-target flex h-11 w-11 items-center justify-center rounded-xl border border-[#b9c7bf] bg-white text-[#1a221e] hover:bg-[#e4ece7]"
             >
               <Lock className="h-4 w-4" />
             </button>
@@ -143,7 +143,7 @@ function AppShell() {
       {/* Mobile Bottom Navigation */}
       <nav
         aria-label="Primary"
-        className="pb-safe fixed bottom-0 left-0 right-0 z-40 border-t border-[#ddd6c7] bg-white/95 backdrop-blur-sm no-print"
+        className="pb-safe fixed bottom-0 left-0 right-0 z-40 border-t border-[#cdd7d1] bg-white/95 backdrop-blur-sm no-print"
       >
         <div className="mx-auto grid max-w-3xl grid-cols-6">
           {navItems.map((item) => {

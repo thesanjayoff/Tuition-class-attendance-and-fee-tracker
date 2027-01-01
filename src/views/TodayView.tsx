@@ -152,7 +152,7 @@ export function TodayView({
         <button
           type="button"
           onClick={() => onNavigate('attendance')}
-          className="rounded-2xl border border-[#ddd6c7] bg-white p-3 text-left transition hover:border-[#1b4332]"
+          className="rounded-2xl border border-[#cdd7d1] bg-white p-3 text-left transition hover:border-[#1b4332]"
         >
           <CalendarCheck className="mb-1 h-5 w-5 text-[#1b4332]" />
           <div className="tabular-nums text-2xl font-bold text-[#1a221e]">{pendingAttendanceCount}</div>
@@ -162,7 +162,7 @@ export function TodayView({
         <button
           type="button"
           onClick={() => onNavigate('fees')}
-          className="rounded-2xl border border-[#ddd6c7] bg-white p-3 text-left transition hover:border-[#1b4332]"
+          className="rounded-2xl border border-[#cdd7d1] bg-white p-3 text-left transition hover:border-[#1b4332]"
         >
           <IndianRupee className="mb-1 h-5 w-5 text-[#b45309]" />
           <div className="tabular-nums text-lg font-bold text-[#1a221e] sm:text-xl">
@@ -174,7 +174,7 @@ export function TodayView({
         <button
           type="button"
           onClick={() => onNavigate('tests')}
-          className="rounded-2xl border border-[#ddd6c7] bg-white p-3 text-left transition hover:border-[#1b4332]"
+          className="rounded-2xl border border-[#cdd7d1] bg-white p-3 text-left transition hover:border-[#1b4332]"
         >
           <ClipboardList className="mb-1 h-5 w-5 text-[#1e40af]" />
           <div className="tabular-nums text-2xl font-bold text-[#1a221e]">{testsToEnter}</div>
@@ -209,7 +209,7 @@ export function TodayView({
               return (
                 <div
                   key={sess.id}
-                  className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#e5dfd2] bg-[#faf8f4] p-3"
+                  className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#d6e0da] bg-[#f4f8f5] p-3"
                 >
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-2">

@@ -15,7 +15,7 @@ export default defineConfig({
         short_name: 'Kanakku',
         description: 'Offline-first attendance and fee tracker for tuition centres and home tutors (Tamil & English).',
         theme_color: '#1b4332',
-        background_color: '#f8f6f0',
+        background_color: '#f1f5f3',
         display: 'standalone',
         orientation: 'portrait-primary',
         start_url: '/',

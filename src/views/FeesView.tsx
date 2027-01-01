@@ -410,7 +410,7 @@ export function FeesView() {
             className={`tap-target shrink-0 rounded-full px-4 text-xs font-semibold transition ${
               subTab === key
                 ? 'bg-[#1b4332] text-white'
-                : 'border border-[#ddd6c7] bg-white text-[#3a4741]'
+                : 'border border-[#cdd7d1] bg-white text-[#3a4741]'
             }`}
           >
             {label}
@@ -564,7 +564,7 @@ export function FeesView() {
                 <label
                   key={p.key}
                   className={`flex items-center justify-between gap-2 rounded-xl border p-2.5 text-xs ${
-                    p.alreadyPosted ? 'bg-[#f4f1ea] opacity-70 border-[#ddd6c7]' : 'bg-white border-[#cfc7b4]'
+                    p.alreadyPosted ? 'bg-[#e8eeea] opacity-70 border-[#cdd7d1]' : 'bg-white border-[#b9c7bf]'
                   }`}
                 >
                   <div className="flex items-start gap-2">
@@ -605,7 +605,7 @@ export function FeesView() {
               <div className="font-bold text-[#1a221e]">{locale === 'ta' && plan.nameTa ? plan.nameTa : plan.name}</div>
               <div className="space-y-1 text-xs">
                 {plan.versions.map((v) => (
-                  <div key={v.versionId} className="flex items-center justify-between rounded-lg bg-[#faf8f4] px-2.5 py-1.5">
+                  <div key={v.versionId} className="flex items-center justify-between rounded-lg bg-[#f4f8f5] px-2.5 py-1.5">
                     <span>From {v.effectiveFrom} · {v.cadence} · Sibling {v.siblingDiscountPercent ?? 0}%</span>
                     <span className="tabular-nums font-bold">{formatINR(v.amountPaise)}</span>
                   </div>
@@ -666,7 +666,7 @@ export function FeesView() {
             </FieldLabel>
           </div>
           {upiQrDataUrl && (
-            <img src={upiQrDataUrl} alt="Tutor UPI QR" className="mx-auto rounded-2xl border border-[#ddd6c7] bg-white p-2" />
+            <img src={upiQrDataUrl} alt="Tutor UPI QR" className="mx-auto rounded-2xl border border-[#cdd7d1] bg-white p-2" />
           )}
           <PrimaryButton onClick={markUpiReceived} disabled={!canWrite} className="w-full">
             <CheckCircle2 className="h-4 w-4" />
@@ -676,7 +676,7 @@ export function FeesView() {
       )}
 
       {/* GST / Tax honesty note */}
-      <p className="rounded-xl border border-[#e5dfd2] bg-[#faf8f4] p-3 text-xs text-[#4b5a53]">
+      <p className="rounded-xl border border-[#d6e0da] bg-[#f4f8f5] p-3 text-xs text-[#4b5a53]">
         {t.fees.gstDisclaimer}
       </p>
 
@@ -714,7 +714,7 @@ export function FeesView() {
                   <div
                     key={line.entry.id}
                     className={`rounded-xl border p-2.5 text-xs ${
-                      line.isReversed ? 'border-[#ddd6c7] bg-[#f4f1ea] line-through opacity-70' : 'border-[#e5dfd2] bg-white'
+                      line.isReversed ? 'border-[#cdd7d1] bg-[#e8eeea] line-through opacity-70' : 'border-[#d6e0da] bg-white'
                     }`}
                   >
                     <div className="flex items-center justify-between gap-2">
@@ -768,7 +768,7 @@ export function FeesView() {
         {printReceipt && (
           <div className="space-y-4">
             <div className="print-sheet rounded-2xl border border-[#1b4332] bg-white p-5 space-y-3 text-sm">
-              <div className="border-b border-[#ddd6c7] pb-3">
+              <div className="border-b border-[#cdd7d1] pb-3">
                 <div className="text-lg font-bold text-[#1b4332]">{state.settings.centreName}</div>
                 <div className="text-sm font-semibold text-[#1a221e]">{state.settings.centreNameTa}</div>
                 <div className="text-xs text-[#4b5a53]">{state.settings.address}</div>
