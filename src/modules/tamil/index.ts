@@ -130,12 +130,14 @@ export function extractDraftNumber(transcript: string): number | undefined {
  * Create voice adapter for offline Web Speech API, Bhashini, or Sarvam AI.
  * Remote providers never fire unless explicitly selected and configured with a user endpoint.
  */
+import { sanitizeUrl } from '../../utils/sanitize';
+
 export function createVoiceAdapter(
   provider: VoiceProviderId,
   config?: { bhashiniEndpoint?: string; sarvamEndpoint?: string; apiKey?: string },
 ): VoiceAdapter {
   if (provider === 'bhashini') {
-    const endpoint = config?.bhashiniEndpoint?.trim();
+    const endpoint = config?.bhashiniEndpoint ? sanitizeUrl(config.bhashiniEndpoint) : '';
     return {
       id: 'bhashini',
       label: 'Bhashini (Govt. India ASR)',
@@ -166,7 +168,7 @@ export function createVoiceAdapter(
   }
 
   if (provider === 'sarvam') {
-    const endpoint = config?.sarvamEndpoint?.trim();
+    const endpoint = config?.sarvamEndpoint ? sanitizeUrl(config.sarvamEndpoint) : '';
     return {
       id: 'sarvam',
       label: 'Sarvam AI (Indic ASR)',

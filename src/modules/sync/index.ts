@@ -98,6 +98,8 @@ export function mergeAppStates(local: AppState, remote: AppState): AppState {
   };
 }
 
+import { sanitizeUrl } from '../../utils/sanitize';
+
 export async function pushAndPullEncryptedSync(params: {
   serverUrl: string;
   roomId: string;
@@ -105,7 +107,11 @@ export async function pushAndPullEncryptedSync(params: {
   authToken?: string;
   localState: AppState;
 }): Promise<{ mergedState: AppState; syncedAt: string }> {
-  const base = params.serverUrl.replace(/\/+$/, '');
+  const safeBase = sanitizeUrl(params.serverUrl);
+  if (!safeBase) {
+    throw new Error('Sync server URL must be a valid http(s) URL.');
+  }
+  const base = safeBase.replace(/\/+$/, '');
   const headers: Record<string, string> = { 'Content-Type': 'application/json' };
   if (params.authToken) headers.Authorization = `Bearer ${params.authToken}`;
 
