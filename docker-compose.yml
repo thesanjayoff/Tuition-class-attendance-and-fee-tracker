@@ -1,0 +1,18 @@
+services:
+  sync-server:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    ports:
+      - "8787:8787"
+    environment:
+      - PORT=8787
+      - DATA_DIR=/data
+      - SYNC_AUTH_TOKEN=${SYNC_AUTH_TOKEN:-change-this-token}
+      - CORS_ORIGIN=${CORS_ORIGIN:-http://localhost:5173}
+    volumes:
+      - sync_data:/data
+    restart: unless-stopped
+
+volumes:
+  sync_data:
